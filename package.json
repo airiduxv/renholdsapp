@@ -1,0 +1,25 @@
+{
+  "name": "renholdsapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+  "start": "node --env-file=.env server.js",
+  "dev": "node --watch --env-file=.env server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/airiduxv/renholdsapp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/airiduxv/renholdsapp/issues"
+  },
+  "homepage": "https://github.com/airiduxv/renholdsapp#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
