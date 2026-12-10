@@ -1,5 +1,4 @@
 import mysql from 'mysql2/promise';
-import db from './db.js';
 
 // Kobler til databasen med verdiene fra .env
 const db = mysql.createPool({
